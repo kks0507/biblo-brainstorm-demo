@@ -11,7 +11,7 @@ export default function AuthorDetailPanel({ researcher }: AuthorDetailPanelProps
   if (!researcher) {
     return (
       <div
-        className="w-[420px] shrink-0 h-full flex flex-col items-center justify-center border-l panel-enter"
+        className="flex-1 min-w-0 h-full flex flex-col items-center justify-center border-l panel-enter"
         style={{
           background: "var(--bg-base)",
           borderColor: "var(--border-subtle)",
@@ -45,7 +45,7 @@ export default function AuthorDetailPanel({ researcher }: AuthorDetailPanelProps
   /* ── Selected state ── */
   return (
     <div
-      className="w-[420px] shrink-0 h-full flex flex-col border-l panel-enter"
+      className="flex-1 min-w-0 h-full flex flex-col border-l panel-enter"
       style={{
         background: "var(--bg-base)",
         borderColor: "var(--border-subtle)",
